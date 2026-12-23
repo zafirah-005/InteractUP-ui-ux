@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initiatives | InteractUp</title>
+<meta name="description" content="All 13 InteractUp initiatives across speaking, careers, startups and global youth work.">
+<meta name="theme-color" content="#0a0506">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-initiatives">
+<div class="pre" id="pre" aria-hidden="true"><div><span id="preN">0</span><i>%</i></div><p>InteractUp</p></div>
+<main id="home">
+<section class="page-hero">
+  <div class="grid-floor" aria-hidden="true"></div>
+  <p class="eyebrow tag-in">13 ecosystems</p>
+  <h1 class="mega"><span class="row"><span class="split">Everything to</span></span><span class="row r2"><span class="split serif">start with.</span></span></h1>
+  <p class="lead tag-in">From stage fluency to startups, international conferences to community service. Pick an initiative to see who it's for, what you do and what you take away.</p>
+  <div class="cta tag-in"><a class="pill-btn hot" href="#all">Browse all 13</a><a class="pill-btn" href="community.html#circle">Find your circle</a></div>
+  <div class="ph-photo hero-art" aria-hidden="false">
+    <span class="orbit o1" style="--d:50s" aria-hidden="true"><i class="sat" style="--a:-60deg"><span>Speak</span></i></span>
+    <span class="orbit o2" style="--d:90s" aria-hidden="true"><i class="sat" style="--a:130deg"><span>Build</span></i></span>
+    <img class="hp hp1" src="assets/photos/event-hub.jpg" alt="Students collaborating in a bright innovation hub" width="900" height="900">
+  </div>
+</section>
+<section id="all" class="sec" data-rail="All initiatives">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">All initiatives</p><h2>Find <em>your room.</em></h2><p class="sub">Filter by ecosystem, then open any card for the full picture.</p></div>
+  <div class="chips rv" id="chips"></div>
+  <div class="grid" id="cards"></div>
+</section>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-box glass">
+    <button class="modal-x" id="mClose" aria-label="Close">×</button>
+    <img id="mImg" alt="" width="560" height="316">
+    <div class="modal-body">
+      <p class="eyebrow" id="mGroup"></p><h3 id="mTitle"></h3><p id="mBlurb" class="sub"></p>
+      <dl class="dl"><div><dt>Who it's for</dt><dd id="mWho"></dd></div><div><dt>What you do</dt><dd id="mDo"></dd></div><div><dt>What you gain</dt><dd id="mGain"></dd></div></dl>
+      <div class="cta"><a class="pill-btn hot" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" target="_blank" rel="noopener">Join the community</a><a class="pill-btn" id="mMore" href="community.html">Find your circle</a></div>
+    </div>
+  </div>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

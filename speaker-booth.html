@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaker Booth | InteractUp</title>
+<meta name="description" content="Practise impromptu speaking in 30 or 60 seconds with a random topic and a live voice waveform.">
+<meta name="theme-color" content="#0a0506">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-booth">
+<div class="pre" id="pre" aria-hidden="true"><div><span id="preN">0</span><i>%</i></div><p>InteractUp</p></div>
+<main id="home">
+<section class="page-hero">
+  <div class="grid-floor" aria-hidden="true"></div>
+  <p class="eyebrow tag-in">30-Second Speaker Booth</p>
+  <h1 class="mega"><span class="row"><span class="split">Find your</span></span><span class="row r2"><span class="split serif">voice.</span></span></h1>
+  <p class="lead tag-in">A free impromptu speaking challenge. Get a topic, hit start and speak. Your microphone stays on your device and nothing is recorded or uploaded.</p>
+  <div class="cta tag-in"><a class="pill-btn hot" href="#booth">Start the booth</a><a class="pill-btn" href="#tips">Speaking tips</a></div>
+  <div class="ph-photo hero-art" aria-hidden="false">
+    <span class="orbit o1" style="--d:50s" aria-hidden="true"><i class="sat" style="--a:-60deg"><span>Speak</span></i></span>
+    <span class="orbit o2" style="--d:90s" aria-hidden="true"><i class="sat" style="--a:130deg"><span>Listen</span></i></span>
+    <img class="hp hp1" src="assets/photos/event-skills.jpg" alt="A student speaking confidently to peers" width="900" height="900">
+  </div>
+</section>
+<!-- SPEAKER BOOTH -->
+<section id="booth" data-rail="Booth" class="sec">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">30-Second Speaker Booth</p><h2>Stage fear? <em>Beat it in half a minute.</em></h2>
+  <p class="sub">Get a random topic and speak for 30 seconds. Your microphone stays on your device; nothing is recorded or uploaded.</p></div>
+  <div class="booth glass rv">
+    <div class="modes" role="group" aria-label="Duration"><button class="mode on" data-d="30">30 sec</button><button class="mode" data-d="60">60 sec</button></div>
+    <div class="topic" id="topic">Press start to get a topic</div>
+    <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" class="r0"/><circle cx="60" cy="60" r="54" class="r1" id="ringFg"/></svg><span id="time">30</span></div>
+    <canvas id="wave" width="600" height="80" aria-hidden="true"></canvas>
+    <div class="cta">
+      <button class="pill-btn hot" id="boothBtn">Start speaking</button>
+      <button class="pill-btn" id="topicBtn">New topic</button>
+    </div>
+    <p class="note" id="boothNote">Allow the microphone to see your voice as a live waveform, or just speak and use the timer.</p>
+    <div class="score" id="score" hidden>
+      <div class="glass"><b id="sPace">–</b><span>Voice energy</span></div>
+      <div class="glass"><b id="sPeaks">–</b><span>Pauses</span></div>
+      <div class="glass"><b id="sTime">–</b><span>Seconds spoken</span></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="tips" class="sec" data-rail="Tips">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Speak with confidence</p><h2>Five habits that <em>change everything.</em></h2></div>
+  <div class="tips">
+    <article class="tip glass rv"><b>1</b><h3>Pause, don't fill</h3><p>A silent beat sounds confident. Replace "umm" with a short pause.</p></article>
+    <article class="tip glass rv"><b>2</b><h3>Open with a point</h3><p>State your answer first, then explain it. Listeners follow clear structure.</p></article>
+    <article class="tip glass rv"><b>3</b><h3>Use one story</h3><p>A short real example beats three abstract claims.</p></article>
+    <article class="tip glass rv"><b>4</b><h3>Slow the first sentence</h3><p>Nerves speed you up. Start slower than feels natural and you settle faster.</p></article>
+    <article class="tip glass rv"><b>5</b><h3>End on purpose</h3><p>Finish with a clear closing line instead of trailing off.</p></article>
+  </div>
+</section>
+<section id="ladder" class="sec" data-rail="Practice ladder">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Practice ladder</p><h2>Climb one <em>level a week.</em></h2></div>
+  <ol class="levels">
+    <li class="glass rv"><b>Level 1</b><div><h3>30 seconds, any topic</h3><p>Get used to the clock and your own voice.</p></div></li>
+    <li class="glass rv"><b>Level 2</b><div><h3>60 seconds with structure</h3><p>Point, reason, example, close.</p></div></li>
+    <li class="glass rv"><b>Level 3</b><div><h3>Argue the opposite</h3><p>Take a topic and speak for the side you disagree with.</p></div></li>
+    <li class="glass rv"><b>Level 4</b><div><h3>Speak in front of people</h3><p>Join a live InteractUp session and take the stage.</p></div></li>
+  </ol>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

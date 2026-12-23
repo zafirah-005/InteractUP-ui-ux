@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community | InteractUp</title>
+<meta name="description" content="Meet the InteractUp circles, take the Find Your Circle quiz and see how the streak ladder works.">
+<meta name="theme-color" content="#0a0506">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-community">
+<div class="pre" id="pre" aria-hidden="true"><div><span id="preN">0</span><i>%</i></div><p>InteractUp</p></div>
+<main id="home">
+<section class="page-hero">
+  <div class="grid-floor" aria-hidden="true"></div>
+  <p class="eyebrow tag-in">The community</p>
+  <h1 class="mega"><span class="row"><span class="split">Find your</span></span><span class="row r2"><span class="split serif">people.</span></span></h1>
+  <p class="lead tag-in">6,000+ students, professionals and founders across 45+ campuses. Take the quiz, see how streaks work and meet the circles.</p>
+  <div class="cta tag-in"><a class="pill-btn hot" href="#circle">Take the quiz</a><a class="pill-btn" href="#streak">How streaks work</a></div>
+  <div class="ph-photo hero-art" aria-hidden="false">
+    <span class="orbit o1" style="--d:50s" aria-hidden="true"><i class="sat" style="--a:-60deg"><span>Connect</span></i></span>
+    <span class="orbit o2" style="--d:90s" aria-hidden="true"><i class="sat" style="--a:130deg"><span>Grow</span></i></span>
+    <img class="hp hp1" src="assets/photos/event-cafe.jpg" alt="Students collaborating around laptops at a community meetup" width="900" height="900">
+  </div>
+</section>
+<section id="circles" class="sec" data-rail="Circles">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Four circles</p><h2>Where do you <em>belong?</em></h2></div>
+  <div class="cols2x2">
+    <article class="circ glass rv"><img src="assets/photos/fluency.jpg" alt="" loading="lazy"><div><h3>The Stage Circle</h3><p>Fluency &amp; Weekend Sessions, InspireTalk and Theatre Group. For people who want to speak without fear.</p></div></article>
+    <article class="circ glass rv"><img src="assets/photos/core-community.jpg" alt="" loading="lazy"><div><h3>The Career Circle</h3><p>Mock Interviews, LinkedIn Personal Branding and Live Projects. For people who want to be hireable.</p></div></article>
+    <article class="circ glass rv"><img src="assets/photos/startup-group.jpg" alt="" loading="lazy"><div><h3>The Builder Circle</h3><p>Start-Up Group, Blueprint Syndicate and Mind Nutrients. For people who want to make things.</p></div></article>
+    <article class="circ glass rv"><img src="assets/photos/connect-circle.jpg" alt="" loading="lazy"><div><h3>The Connect Circle</h3><p>Connect Circle and InteractUp Social. For people who want a supportive group.</p></div></article>
+  </div>
+</section>
+<!-- CIRCLE QUIZ -->
+<section id="circle" data-rail="Quiz" class="sec">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Find Your Circle</p><h2>Which circle <em>fits you?</em></h2></div>
+  <div class="quiz glass rv" id="quiz"></div>
+</section>
+
+
+<!-- STREAK -->
+<section id="streak" data-rail="Streak" class="sec">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Streak Arena</p><h2>Show up. Level up. <em>Get verified.</em></h2>
+  <p class="sub">Consistency earns certificates with a LinkedIn-verifiable ID. Drag the slider to climb the ladder.</p></div>
+  <div class="ladder glass rv">
+    <input type="range" id="streakRange" min="0" max="30" value="7" aria-label="Weeks of streak">
+    <p class="weeks"><b id="weeks">7</b> week streak</p>
+    <ol id="steps"></ol>
+  </div>
+</section>
+
+
+<section id="moments" class="sec" data-rail="Moments">
+  <div class="head rv"><span class="num"></span><p class="eyebrow">Moments</p><h2>The community <em>in pictures.</em></h2></div>
+  <div class="mosaic">
+    <img class="rv" src="assets/photos/event-stage.jpg" alt="Speaker on a lit stage" loading="lazy">
+    <img class="rv" src="assets/photos/theatre-group.jpg" alt="Theatre group rehearsal" loading="lazy">
+    <img class="rv" src="assets/photos/event-cafe.jpg" alt="Peer meetup at a cafe" loading="lazy">
+    <img class="rv" src="assets/photos/interactup-international.jpg" alt="International youth conference" loading="lazy">
+    <img class="rv" src="assets/photos/mind-nutrients.jpg" alt="Peer learning session" loading="lazy">
+    <img class="rv" src="assets/photos/interactup-social.jpg" alt="Community welfare activity" loading="lazy">
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
